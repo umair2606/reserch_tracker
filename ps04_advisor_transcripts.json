@@ -1,0 +1,130 @@
+{
+  "dataset_id": "ps04-advisor-transcripts-v1",
+  "title": "PS-04 Multi-Advisor Strategic Transcript Corpus",
+  "topics": [
+    {
+      "topic_id": "ai-infra-migration",
+      "title": "Enterprise AI Infrastructure & Hybrid-Cloud Migration",
+      "category": "Technology & Infrastructure",
+      "date": "2026-11-18",
+      "description": "Advisory interviews evaluating GPU cluster commitments, managed foundation model APIs, data residency, and Q1-Q3 migration economics.",
+      "transcripts": [
+        {
+          "source_id": "adv-rostova",
+          "advisor_name": "Dr. Elena Rostova",
+          "role": "Principal Cloud Infrastructure Advisor",
+          "organization": "Nordic Compute Partners",
+          "date": "2026-11-14",
+          "transcript": "I strongly advise against signing a three-year reserved GPU contract before Q3 2027. Compute pricing is falling roughly 22% year-over-year, and locking into dedicated H200 capacity right now traps capital in depreciating silicon. Instead, keep 70% of inference workloads on serverless hyperscaler endpoints and only self-host fine-tuned 8B-parameter models inside our VPC for PII-heavy compliance workflows. Where everyone on the technical committee does agree is zero-trust telemetry: we must deploy unified prompt-logging and token-cost attribution before migrating a single production team. One overlooked risk is egress fees between our European warehouse in Frankfurt and US-East training buckets, which already cost us $140,000 last quarter without anyone flagging it in FinOps reviews."
+        },
+        {
+          "source_id": "adv-kulkarni",
+          "advisor_name": "Vikram Kulkarni",
+          "role": "VP of Applied AI Strategy",
+          "organization": "Meridian Advisory",
+          "date": "2026-11-15",
+          "transcript": "If we want predictable p95 latency under 450 milliseconds for our flagship customer copilot, relying primarily on multi-tenant serverless APIs will fail during peak market hours. We should lock in a three-year reserved GPU cluster commitment immediately to secure a 38% discount and guaranteed capacity ahead of the Q1 enterprise launch. I completely align with Elena's team on needing centralized token-cost attribution and prompt-logging from day one, because shadow AI spend is already spiraling. However, we should consolidate everything onto a single hyperscaler region in US-East rather than splitting inference across regional VPCs, because cross-region orchestration adds too much DevOps overhead for a 14-person platform team."
+        },
+        {
+          "source_id": "adv-chen",
+          "advisor_name": "Marcus Chen",
+          "role": "Chief Information Security Advisor",
+          "organization": "Vanguard Cyber Counsel",
+          "date": "2026-11-16",
+          "transcript": "From a regulatory standpoint, consolidating EU customer inference into US-East is a non-starter under updated DORA and GDPR enforcement guidelines. Customer PII and financial transcripts cannot leave Frankfurt-based VPC boundaries, regardless of contractual SCCs. We absolutely must enforce unified prompt-logging and automated PII redaction gateways before any production launch—that is table stakes across every framework we audited. On infrastructure economics, I am neutral on reserved versus on-demand GPUs, provided the vendor signs an airtight zero-data-retention addendum. Also note an unaddressed operational gap: our incident response playbook currently has zero runbooks for model-poisoning or prompt-injection escalation, which our external auditor explicitly flagged for Q1 remediation."
+        }
+      ]
+    },
+    {
+      "topic_id": "pricing-model-shift",
+      "title": "Q2 SaaS Pricing Transition: Seat-Based to Usage-Linked Tiers",
+      "category": "Revenue & Go-To-Market",
+      "date": "2026-11-22",
+      "description": "Commercial, finance, and customer-success advisor perspectives on migrating enterprise accounts from flat seat licenses to hybrid consumption pricing.",
+      "transcripts": [
+        {
+          "source_id": "adv-thornton",
+          "advisor_name": "Claire Thornton",
+          "role": "SaaS Monetization Partner",
+          "organization": "Summit Growth Equity",
+          "date": "2026-11-19",
+          "transcript": "Our benchmark data across 40 B2B AI platforms shows pure seat-based pricing erodes net dollar retention once automation reduces headcount inside customer teams. We need to launch a hybrid platform-fee plus metered-action model by April 1, targeting a 15% uplift in average contract value. Existing enterprise accounts should be migrated immediately upon annual renewal with no legacy grandfathering beyond 90 days, otherwise sales reps will discount back into flat tiers. That said, every advisor I have spoken with agrees we must ship a real-time customer usage dashboard with soft-cap alerts before billing a single overage dollar, because surprise invoices trigger immediate executive churn."
+        },
+        {
+          "source_id": "adv-okonkwo",
+          "advisor_name": "David Okonkwo",
+          "role": "Enterprise Revenue Operations Advisor",
+          "organization": "Catalyst CRO Network",
+          "date": "2026-11-20",
+          "transcript": "Forcing legacy Fortune 500 accounts onto metered pricing within 90 days of renewal will stall at least $8.4 million in Q2 renewals. Procurement teams in banking and healthcare require fixed annual budget ceilings and cannot get CFO sign-off on uncapped consumption schedules mid-year. We should grandfather existing enterprise cohorts for at least 18 months while testing the hybrid consumption tiers exclusively on net-new logos and mid-market expansions first. Like Claire, I strongly emphasize shipping the real-time usage dashboard and proactive soft-cap alerts ahead of rollout—transparency is non-negotiable. One unique lever nobody has modeled yet is offering prepaid annual credit pools at a 12% volume rebate, which preserves GAAP revenue predictability while capturing upside."
+        },
+        {
+          "source_id": "adv-sato",
+          "advisor_name": "Haruka Sato",
+          "role": "Head of Customer Value Advisory",
+          "organization": "Pacific Retention Labs",
+          "date": "2026-11-21",
+          "transcript": "Customer interviews from our top 25 accounts reveal deep anxiety around unpredictable AI billing. Eleven of those accounts explicitly stated they would throttle internal adoption if every automated workflow run incurred a visible micro-charge. I support David's recommendation to shield legacy enterprise contracts for 18 months and pilot hybrid pricing with new mid-market cohorts first. Everyone agrees that real-time usage dashboards with threshold notifications are mandatory prior to launch. Additionally, our telemetry shows 62% of enterprise value comes from multi-department workflow orchestration rather than raw query volume, meaning our pricing metric should anchor on active automated workflows rather than per-API-call tokens."
+        }
+      ]
+    },
+    {
+      "topic_id": "apac-market-entry",
+      "title": "APAC Expansion: Singapore Hub vs. Tokyo Joint Venture",
+      "category": "Global Expansion & M&A",
+      "date": "2026-11-25",
+      "description": "Regional market-entry assessment comparing direct subsidiary launch in Singapore against a strategic joint venture in Tokyo.",
+      "transcripts": [
+        {
+          "source_id": "adv-tanaka",
+          "advisor_name": "Kenji Tanaka",
+          "role": "Managing Director, East Asia Strategy",
+          "organization": "Kuroda & Associates",
+          "date": "2026-11-23",
+          "transcript": "Entering Japan without a local joint-venture partner is a six-year uphill battle. Enterprise buyers in Tokyo demand localized Japanese support, domestic reference customers, and established keiretsu trust channels that a remote Singapore subsidiary simply cannot provide. Forming a 51/49 joint venture with Nikko Digital gives us immediate distribution to 180 tier-one financial institutions by Q3. Where the broader advisory board aligns is on hiring a bilingual Country GM at least four months before commercial launch, and avoiding localized custom forks of our core codebase. Note also that Japan's FSA cloud guidelines require quarterly penetration test attestations performed by an accredited local assessor, which adds roughly $210,000 in annual compliance cost."
+        },
+        {
+          "source_id": "adv-lim",
+          "advisor_name": "Sophia Lim",
+          "role": "ASEAN FinTech Expansion Advisor",
+          "organization": "Straits Capital Partners",
+          "date": "2026-11-24",
+          "transcript": "A Tokyo joint venture right now is premature and ties up 49% of regional equity before product-market fit in Asia is proven. Singapore offers English-law contracts, MAS fintech sandbox grants covering up to 40% of initial engineering payroll, and direct reach into ASEAN banking groups across Malaysia, Indonesia, and Singapore itself. We should establish a wholly owned Singapore regional hub in Q1 with a lean 10-person team and defer any equity joint ventures in Japan until 2028. I fully concur with Kenji that we must hire a dedicated bilingual regional GM four months ahead of go-live and strictly prohibit region-specific codebase forks so engineering velocity stays intact."
+        },
+        {
+          "source_id": "adv-wright",
+          "advisor_name": "Arthur Wright",
+          "role": "Cross-Border Tax & Legal Counsel",
+          "organization": "Alder & Sterling LLP",
+          "date": "2026-11-25",
+          "transcript": "From a corporate structuring and IP protection perspective, a 51/49 joint venture introduces severe IP leakage risk and complex transfer-pricing audits if core R&D remains in the US. A wholly owned subsidiary in Singapore is vastly cleaner for holding regional customer contracts and qualifying for the 10% Development and Expansion Incentive tax rate. Both commercial advisors are spot-on about keeping a single unified codebase—forking software across jurisdictions creates nightmare export-control and licensing liabilities—and appointing the regional GM early is essential for statutory director residency rules in Singapore. One hidden timeline risk: MAS licensing and employment pass approvals for foreign technical leads are currently averaging 14 weeks, which threatens a Q1 launch unless filings start this month."
+        }
+      ]
+    },
+    {
+      "topic_id": "supply-chain-resilience",
+      "title": "Hardware Supply Chain Diversification & Nearshoring Plan",
+      "category": "Operations & Risk",
+      "date": "2026-11-29",
+      "description": "Manufacturing and procurement advisory reviews covering dual-sourcing PCB assembly, Mexico nearshoring, and buffer inventory policy.",
+      "transcripts": [
+        {
+          "source_id": "adv-morales",
+          "advisor_name": "Isabel Morales",
+          "role": "Global Supply Chain Advisor",
+          "organization": "Vertex Operations Group",
+          "date": "2026-11-27",
+          "transcript": "Keeping 85% of our tier-1 PCB assembly concentrated in Shenzhen leaves us exposed to sudden tariff spikes and 11-week ocean freight delays. We should shift 40% of assembly volume to Guadalajara, Mexico by Q4 2027, which cuts US delivery lead times from 34 days to 6 days despite an 8% higher unit assembly cost. All three supply advisors agree on dual-sourcing critical power-management ICs immediately and maintaining a rolling 12-week safety stock of long-lead semiconductors. However, don't underestimate Monterrey and Guadalajara engineering talent scarcity: we will need to budget for a dedicated supplier-quality engineering team on-site rather than managing remotely."
+        },
+        {
+          "source_id": "adv-brennan",
+          "advisor_name": "Liam Brennan",
+          "role": "Chief Procurement & Cost Strategist",
+          "organization": "Ironclad Manufacturing Partners",
+          "date": "2026-11-28",
+          "transcript": "Shifting 40% of PCB assembly to Mexico in 2027 will compress gross margins by 340 basis points, because local sub-tier component ecosystems in Guadalajara still import 60% of passives from Asia anyway. Instead of nearshoring final assembly to Mexico, we should diversify into Penang, Malaysia and Vietnam, which preserves Asian component proximity while avoiding single-country tariff risk at only a 2% unit cost delta. I completely agree with Isabel on immediately dual-sourcing power-management ICs and holding 12 weeks of semiconductor safety stock. Also worth flagging: our current contract manufacturer's force-majeure clause lacks pandemic and port-closure SLA remedies, which legal should renegotiate before any Q1 PO renewal."
+        }
+      ]
+    }
+  ]
+}
